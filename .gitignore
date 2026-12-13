@@ -1,0 +1,27 @@
+# ── Credentials & environment ──────────────────────────────
+# php/config.env.php contains DB passwords and live credentials.
+# NEVER commit it. Use config.example.php as a template.
+php/config.env.php
+php/config.php
+
+# ── User uploads ────────────────────────────────────────────
+uploads/images/*
+uploads/files/*
+uploads/projects/*
+# Keep the directories themselves
+!uploads/images/.gitkeep
+!uploads/files/.gitkeep
+!uploads/projects/.gitkeep
+
+# ── OS / editor noise ───────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ── Logs ────────────────────────────────────────────────────
+*.log
+error_log
+
+# Private admin setup script
+reset_admin.php

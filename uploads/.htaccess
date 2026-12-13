@@ -1,0 +1,23 @@
+# Disable engine execution for PHP scripts under this directory
+<Files *.php>
+    Order Deny,Allow
+    Deny from all
+</Files>
+
+# Remove handlers for scripts
+RemoveHandler .php .phtml .php3 .php4 .php5 .php6 .php7 .php8 .phps
+RemoveType .php .phtml .php3 .php4 .php5 .php6 .php7 .php8 .phps
+
+# Turn off PHP engine if module is loaded
+<IfModule mod_php.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php5.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php7.c>
+    php_flag engine off
+</IfModule>
+<IfModule mod_php8.c>
+    php_flag engine off
+</IfModule>
